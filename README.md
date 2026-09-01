@@ -1,4 +1,5 @@
 # PyMyBatis
+## 当前版本不再维护，维护的版本被移入springbootAI框架里面，需要可以参考。
 
 PyMyBatis 1.1.0 是一个 Python SQL Mapper 框架，提供 `#{...}` 参数绑定、注解 Mapper、XML 映射、动态 SQL、共享连接池、事务、分页和基础安全组件。它借鉴 Java MyBatis 的使用方式，但不是 Java MyBatis 的二进制或插件兼容实现。
 
